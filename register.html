@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ลงทะเบียน</title>
+</head>
+<body>
+
+  <!-- หัวเว็บ -->
+  <header>
+    <h1>paisan_821</h1>
+  </header>
+
+  <hr>
+
+  <main>
+    <h1>ลงทะเบียน</h1>
+
+    <h2>สมัครเล่นเกม</h2>
+    <p>กรอกข้อมูลให้ครบถ้วนเพื่อทำการสมัครไอดีเล่นเกม</p>
+
+    <form action="" method="post">
+
+      <!-- อีเมล + OTP -->
+      <label for="email">อีเมล (ใช้สำหรับกู้คืนและเปลี่ยนรหัสผ่าน)</label><br>
+      <input type="email" id="email" name="email" placeholder="ใส่อีเมล" required><br><br>
+
+      <label for="otp">Email OTP</label><br>
+      <input type="text" id="otp" name="otp" placeholder="ใส่รหัส OTP" required>
+      <input type="button" value="ส่ง OTP"><br><br>
+
+      <!-- EXE ID -->
+      <label for="exeid">EXE ID (ID เดียวเล่นได้ทุกเกม)</label><br>
+      <input type="text" id="exeid" name="exeid" required><br><br>
+
+      <!-- รหัสผ่าน -->
+      <label for="password">รหัสผ่าน</label><br>
+      <input type="password" id="password" name="password" required><br><br>
+
+      <label for="confirm">ยืนยันรหัสผ่าน</label><br>
+      <input type="password" id="confirm" name="confirm" required><br><br>
+
+      <!-- เบอร์โทร -->
+      <label for="phone">เบอร์โทรที่ใช้</label><br>
+      <input type="tel" id="phone" name="phone" placeholder="ใส่เบอร์โทรศัพท์" required><br><br>
+
+      <!-- ยอมรับเงื่อนไข -->
+      <input type="checkbox" id="accept" name="accept" required>
+      <label for="accept">ยอมรับเงื่อนไขการใช้งาน</label><br><br>
+
+      <!-- กล่องยืนยันตัวตน (แทนกล่อง Cloudflare) -->
+      <fieldset>
+        <legend>ยืนยันตัวตน</legend>
+        <input type="checkbox" id="human" name="human" required>
+        <label for="human">ฉันไม่ใช่โปรแกรมอัตโนมัติ</label>
+      </fieldset>
+      <br>
+
+      <input type="submit" value="สมัครเล่นเกม">
+
+    </form>
+
+    <br>
+
+    <!-- หมายเหตุ -->
+    <fieldset>
+      <legend><b>หมายเหตุ:</b></legend>
+      <ol>
+        <li>สามารถสมัครไอดีได้ 3 ไอดีต่อ 1 Email เท่านั้น</li>
+        <li>หมายเลขโทรศัพท์ 1 เบอร์ สามารถใช้สมัครไอดีได้ 3 ครั้ง</li>
+        <li>หากตรวจสอบพบว่าใช้งานโปรแกรมช่วยเล่นจะมีการลงโทษระงับทุกไอดีที่เกี่ยวข้อง</li>
+      </ol>
+    </fieldset>
+  </main>
+
+</body>
+</html>
